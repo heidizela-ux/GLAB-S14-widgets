@@ -11,6 +11,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Laboratorio14">
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -23,6 +24,25 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- AQUÍ EMPIEZA LO NUEVO DEL PASO 7 -->
+        <activity
+            android:name=".SecondActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".SimpleWidget"
+            android:exported="true"
+            android:label="Widget Simple">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/simple_widget_info" />
+        </receiver>
+
+
     </application>
 
 </manifest>
